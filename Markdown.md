@@ -21,7 +21,7 @@
 1. Ken's cutest point
     1. Smile
     1. Voice
-    1. Movement
+    1. Behavior
 
 ## 表（テーブル）
 パイプ と ハイフン で作成できます。  
