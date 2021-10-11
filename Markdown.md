@@ -64,10 +64,10 @@ Everything.
 まとまった情報を示したり 文面にメリハリを加えることができます。  
 水平線は ハイフン3つ を挟むことで、簡単に記述できます。  
 例).   
-When you want to see ken, you need to meet these conditions.
+When you want to see ken, you need to meet these conditions.  
 ---
-・Don't take pictures without permission.
-・Don't touch Ken without permission.
+・Don't take pictures without permission.  
+・Don't touch Ken without permission.  
 ・Don't talk to Ken without permission.
 ---
 
