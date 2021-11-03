@@ -41,3 +41,23 @@
   - お名前.com  
   - ムームードメイン  
 
+
+## グラフィックツール  
+- Adobe XD  
+- Adobe Photoshop  
+- Adobe Illustrator  
+- Sketch  
+- Affinity Designer  
+- Affinity Photo  
+- Pixelmator  
+- GIMP  
+- FireAlpaca  
+
+## テキストエディター  
+- Atom  
+- Brackets  
+- Visual Studio Code  
+- Dreamweaver  
+- Coda  
+- Sublime Text  
+ 
