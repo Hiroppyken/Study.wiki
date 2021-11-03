@@ -9,7 +9,7 @@
 - Safari
 - Microsoft Edge
 - Microsoft Internet Explorer
-- Firefox
+- Firefox  
 ※今はGoogle Chromeが一番使われている。
 
 ## ワイヤーフレーム作成ツール  
