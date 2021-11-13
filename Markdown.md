@@ -77,5 +77,5 @@ When you want to see ken, you need to meet these conditions.
 ---
 
 ## エスケープ
-エスケープしたいものの前に\を付ける。
+エスケープしたいものの前に\を付ける。  
 例).\<html>~\</html>
